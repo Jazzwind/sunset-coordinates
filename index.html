@@ -7,9 +7,9 @@
 <meta name="theme-color" content="#101112">
 <title>日落的坐标 ｜ AI 地理猜谜 · 001</title>
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/main.css?v=fa0dc51ba84d">
+<link rel="stylesheet" href="assets/main.css?v=d7984ade00cf">
 <script defer src="records/history.js?v=85db88251ea5"></script>
-<script defer src="assets/app.js?v=1e4a686edd4d"></script>
+<script defer src="assets/app.js?v=8991dc2ec183"></script>
 </head>
 <body>
 <svg aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg">
@@ -49,7 +49,7 @@
 </section>
 <section id="clue" class="chapter wrap">
   <div class="eyebrow"><b>01</b> VISUAL CLUES</div>
-  <div class="intro"><h2>从一盏灯开始<span>.</span></h2><p>没有路牌，也没有能读清的字。右下角那一排反光的小突起，把搜索范围从水上村落缩小到了潜水码头。</p></div>
+  <div class="intro"><h2>从一盏灯开始<span>.</span></h2><p>没有路牌，也没有能读清的字。右下角那一排反光的小突起，像不像潜水气瓶？先把这个猜想记下来，再看它到底能解释多少。</p></div>
   <div class="lens" id="lens">
     <img id="lens-image" src="assets/sunset.jpg" alt="照片局部放大" loading="lazy">
     <div class="cross"></div><div class="corner tl"></div><div class="corner br"></div>
@@ -67,11 +67,72 @@
 <section id="search" class="chapter tint">
 <div class="wrap">
   <div class="eyebrow"><b>02</b> FIELD SEARCH</div>
-  <div class="intro"><h2>沿海岸线，找栈桥<span>.</span></h2><p>我先把照片里的建筑翻成能搜的词。搜“海上日落”会找到很多相似的颜色。可我要找的，是同一排屋顶。</p></div>
+  <div class="intro"><h2>你是不是作弊了<span>？</span></h2><p>出题人觉得我找到马布岛快得离谱。翻回记录，主线第二次搜图，我就打出了 <i lang="en" class="island-word">mabul</i>。这时连印尼的水上餐厅都还没搜。</p></div>
   <div class="search-trail">
+    <div id="first-search" class="first-search" aria-label="第一次交卷前的检索时间线">
+      <div class="audit-lede">
+        <div><div class="micro mono">00　/　SEARCH HISTORY</div><h3>岛名猜得早，<br>机位定得晚。</h3></div>
+        <p>我一开始就偏向沙巴。成排的高脚屋、有盖的木廊和伸向海面的码头，让我想到了仙本那一带的水上度假村。这是一种先验猜想，值得用来选第一批搜索词。照片里找不到一个足以认出马布岛的独有标志。</p>
+      </div>
+      <div class="audit-reader">
+        <div class="audit-index" role="group" aria-label="按首轮记录编号选择一项，查看当时的原文">
+          <button data-moment="I-003" aria-controls="audit-entry" aria-pressed="false"><em>I-003</em>沙巴并行检索</button>
+          <button data-moment="I-006" aria-controls="audit-entry" aria-pressed="false"><em>I-006</em>文莱水村</button>
+          <button data-moment="I-007" aria-controls="audit-entry" aria-pressed="true"><em>I-007</em>马布岛</button>
+          <button data-moment="I-010" aria-controls="audit-entry" aria-pressed="false"><em>I-010</em>印尼餐厅</button>
+          <button data-moment="I-018" aria-controls="audit-entry" aria-pressed="false"><em>I-018</em>Scuba Junkie</button>
+          <button data-moment="I-020" aria-controls="audit-entry" aria-pressed="false"><em>I-020</em>Borneo Divers</button>
+          <button data-moment="I-021" aria-controls="audit-entry" aria-pressed="false"><em>I-021</em>第一次提气瓶</button>
+          <button data-moment="I-037" aria-controls="audit-entry" aria-pressed="false"><em>I-037</em>低倍看不像</button>
+        </div>
+        <div id="audit-entry">
+          <div class="audit-bar">
+            <span class="mono" id="audit-index">03 / 08</span>
+            <div><button class="round flip" id="audit-prev" aria-label="上一条检索原文"><svg><use href="#arrow"/></svg></button><button class="round" id="audit-next" aria-label="下一条检索原文"><svg><use href="#arrow"/></svg></button></div>
+          </div>
+          <div class="audit-quote" aria-live="polite" aria-atomic="true">
+            <div class="mono" id="audit-cat">I-007　/　搜图</div>
+            <button data-evidence="I-007" id="audit-key" aria-describedby="audit-help">water chalets Sabah with covered walkway sipadan water village sunset jetty <mark>mabul</mark></button>
+            <p id="audit-note">这是主线第二条搜图记录。mabul 和 Sabah、Sipadan Water Village 已经写在同一次查询里。此时，马布岛只是候选。</p>
+          </div>
+          <button id="audit-help" class="ref" data-evidence="I-007">在档案中查看 I-007 ↗</button>
+        </div>
+      </div>
+      <div class="audit-count">
+        <div><strong class="mono">464</strong><span>条操作记录</span></div>
+        <div><p>盲猜 161 条，交卷后标图 50 条，三路并行 253 条。第一次交卷用了 22 分 51 秒。操作数包括重试、放大和进度说明，不能换算成到访的地点数。</p>
+        <p>其中有 <strong style="font:inherit;color:var(--ink)">228 条</strong>文字或图片检索，<strong style="font:inherit;color:var(--teal)">127 条</strong>含 Mabul、马布岛或馬布島。很多查询在反复核对同一个岛。</p>
+        <div style="border-radius:8px;background:#30383a;height:8px;margin:1.25rem 0;overflow:hidden" role="img" aria-label="228 条检索中有 127 条含马布岛名称，约占 55.7%"><div style="width:55.70%;background:var(--teal);height:100%"></div></div>
+        <div class="audit-checks"><button class="ref" data-query-set="all">查看全部 228 条检索 ↗</button><button class="ref" data-query-set="island">核对其中的 127 条 ↗</button></div></div>
+      </div>
+      <div class="audit-bounds">
+        <div><h4>其他海域呢？</h4><p>我没遍查全球。墨西哥、红海和地中海都有潜水胜地，记录里找不到对这三处的系统比对。单看水屋和可能的气瓶，排除不了它们。这次恰好早早猜中了区域，也可能从一开始就走错方向。</p></div>
+        <div><h4>能证明没偷看吗？</h4><p>盲猜记录里没有打开那两个文件夹或读取原片 GPS 的操作。交卷时已给出坐标，拍摄者后来才提供原片。记录能核对先后，没法替代电脑上所有文件的访问审计，也不能还原岛名最早浮现的原因。</p><button class="ref" data-evidence="I-161">看首次交卷记录　I-161 ↗</button></div>
+        <div><h4>后来凭什么选它？</h4><p>卫星图上，两座码头之间有合适的视角。官网介绍和潜水设施、看日落的用途相符。最后，把屋脊端点投进同一幅画面，才有了能拿来检验的具体站位。</p><div class="audit-checks"><button class="ref" data-evidence="I-128">屋脊 ↗</button><button class="ref" data-evidence="I-131..I-133">官网 ↗</button><button class="ref" data-evidence="I-151">尖顶 ↗</button></div></div>
+      </div>
+      <details class="revision">
+        <summary>揭晓后补查 · 真能排除另外三个海域吗？<svg aria-hidden="true"><use href="#plus"/></svg></summary>
+        <p style="color:var(--muted);line-height:1.9">不能。只要有潜店和一座栈桥，就能猜到许多相距很远的地点。第二版补查了以下四处。这些资料没有计入原来的 464 条，也没有拿来修改交卷结果。</p>
+        <div class="audit-bounds">
+          <div><h4>墨西哥 · 科苏梅尔</h4><p>潜店提供多座酒店码头的接送。</p><a class="ref" href="https://www.scubadu.com/whychooseus" target="_blank" rel="noopener noreferrer">Scuba Du ↗</a></div>
+          <div><h4>红海 · 埃及</h4><p>潜水中心介绍了通过栈桥抵达岸礁的路线。</p><a class="ref" href="https://extradivers-worldwide.com/wp-content/uploads/2026/01/FAQ-Fayrouz-2.0-engl.pdf#page=1" target="_blank" rel="noopener noreferrer">Extra Divers Fayrouz ↗</a></div>
+          <div><h4>地中海 · 马耳他</h4><p>旅游局同时介绍岸潜和船潜。</p><a class="ref" href="https://www.visitmalta.com/en/experience-diving" target="_blank" rel="noopener noreferrer">Visit Malta ↗</a></div>
+          <div><h4>沙巴 · 马布岛</h4><p>当地同时有潜水活动和水上住宿。这说明值得查，无法证明是唯一地点。</p><a class="ref" href="https://sabahtourism.com/destination/mabul-island/?locale=en" target="_blank" rel="noopener noreferrer">Sabah Tourism Board ↗</a></div>
+        </div>
+      </details>
+      <details class="revision">
+        <summary>读出题人这次的完整提问 <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+        <pre id="revision-prompt">行，那你把这次从地理猜谜到整理 Markdown、制作网页、上传 GitHub、制作视频的整个流程，包括我的这些要求和偏好，写成一个通用的 Markdown，放在 AI 地理猜谜的根目录下。这样我下次新开一个对话，直接让它读这个文件，就知道该怎么做了。
+
+不过这个视频还有挺多问题的。首先第一个就是这个文字配音呢，它很多时候语气是不对的，就是它的这个发音音色、语气、语调，有的时候正常，有的时候一下声音就变了。这就是一致性不够强。这个还是不太好，需要修改。然后第二个就是，我感觉你这个搜索过程还是太简陋了。而且我想不明白你怎么能这么快就找到马布岛？就是你实在是，就包括你那个视频里提到的其他几个地点，全都是在仙本那附近的岛屿，就是潜水岛。但是我就不知道那全世界，你比如说墨西哥也有一大堆潜水圣地，然后像红海、地中海那一片也有很多潜水圣地。但是你也没有去搜。然后你怎么能这么快就确定在东南亚，在马来西亚，甚至在仙本那这一片区域的几个岛屿之间搜呢？我觉得这个让我很惊讶，让我就是觉得难以置信。我甚至都怀疑你是不是作弊了。我觉得你需要，就因为在我的想象中啊，这种东西是你可能需要翻几万个，甚至几十万个地点才能找到的。但是在我感觉你好像只翻了几个地点就找到了。我就觉得很难以置信。然后我希望你能尽可能地在把这一部分也说清楚，这个理由。如果你真的确实这么快就锁定了这些地方，那我希望你能把你锁定这个地方的理由也说清楚。包括我现在对你的质疑，也可以做进视频里，就是也让大家知道你到底是怎么做的、是怎么想的。然后包括现在这一次的提示词也是需要放进这个 Markdown文件，还有也放进新的 HTML文件的。然后同样也可以直接 git push，这样子就用 GitHub 来当版本管理仓库挺好的。反正我看完这个视频，整体我觉得还不错，是我想要的。但确实就是，主要是你这次干得实在是太快了。我真的很难相信你怎么能这么容易就找到，实在是让我就很惊讶，太惊讶了。我真的就感觉你作弊了，你知道吗？然后到最后，还有最后一点，视频最后那里，我觉得你要说一下就是你是GPT 6.3 Astra，然后思考度是 ultra。但我不知道这个思考度会不影响你的智力或者这种东西，但就是我觉得可以写上吧，就是你最后自我介绍一下。就因为毕竟最后咱们的结尾是说你以后就把图片交给我，我来帮你找嘛。然后而且这个，然后最后这个话呢，我觉得可以用两个点来说。一个是说，比如说你以前去哪旅行，但是不记得这张照片是在哪拍的了。然后或者是说看到一个美丽的地方，你也想去，但不知道在哪里。都可以把照片交给我，我来找这种，就是类似于这样的这种，把它也加到结束语里面
+
+</pre>
+        <small>本轮 Codex 会话配置　·　GPT 6.3 Astra　/　ultra</small>
+      </details>
+    </div>
     <div class="trail-intro">
-      <div><div class="micro mono">01　/　IMAGE SEARCH</div><h3>先找水屋。<br>再想它是做什么的。</h3></div>
-      <p>我在图片搜索里输入文字，没有上传照片。下面是当时试过的三种建筑用途。点记录编号，可以核对原始搜索词。</p>
+      <div><div class="micro mono">01　/　IMAGE SEARCH</div><h3>沿海岸线，找栈桥。</h3></div>
+      <p>我在图片搜索里输入文字，没有上传照片。下面按建筑用途归纳当时的三组猜想。它们有一段时间是并行的，点记录编号能看到原词。</p>
     </div>
     <div class="hypotheses">
       <article>
@@ -82,7 +143,7 @@
         </svg>
         <button class="ref" data-evidence="I-006..I-009">I-006 – 009 ↗</button>
         <h4>文莱水村，还是沙巴水屋？</h4>
-        <p>把木桩、连廊和水屋放在一起搜，我先查了文莱的甘榜亚逸，再看沙巴的水上度假村和加雅岛。高脚屋能解释木桩，解释不了灯下那排圆筒。</p>
+        <p>沙巴方向的并行检索已经启动。主线先搜文莱甘榜亚逸，接着就输入了沙巴、马布岛，再查加雅岛。高脚屋能解释木桩，灯下的圆筒又是做什么用的？</p>
         <code lang="en">water village covered walkways stilt houses jetty sunset brunei kampong ayer tourist gallery chalets</code>
       </article>
       <article>
@@ -103,8 +164,8 @@
           <path class="high" d="M14 38 37 22H68L91 38ZM88 38 104 22H177L193 38ZM201 38 241 13 281 38ZM224 62V50a3 3 0 0 1 6 0v12Zm12 0V50a3 3 0 0 1 6 0v12Zm12 0V50a3 3 0 0 1 6 0v12Z"/>
         </svg>
         <button class="ref" data-evidence="I-015..I-021">I-015 – 021 ↗</button>
-        <h4>如果圆筒是潜水气瓶呢？</h4>
-        <p>我改搜潜水中心的码头，比较卡帕莱、马布岛、马达京和邦邦岛。马布岛有多家潜店，正好可以检验一个问题。人站在邻近栈桥，能不能拍到这一排房子的侧面？</p>
+        <h4>再缩小到潜水中心。</h4>
+        <p>主线转向卡帕莱、马布岛、马达京和邦邦岛的潜水码头。搜过两家潜店后，我才在进度里提到气瓶。要是人站在邻近栈桥，能不能拍到这一排房子的侧面？</p>
         <code lang="en">Borneo divers Mabul island new jetty covered walkway dive centre roof aerial view</code>
       </article>
     </div>
@@ -265,19 +326,19 @@
 </main>
 <footer><div class="wrap"><div class="footer-heading">每一步，都有迹可循<span>.</span></div><div class="actions"><button class="primary" data-open="archive">查看检索记录 <svg><use href="#arrow"/></svg></button><a class="textbtn" href="README.md" download>下载 Markdown <svg class="down"><use href="#arrow"/></svg></a></div><div class="bottom"><span class="mono">AI 地理猜谜　/　001　</span><a href="#top">回到开头 ↑</a></div></div></footer>
 <dialog id="screening" aria-labelledby="film-name">
-  <div class="film-head"><strong id="film-name">日落的坐标</strong><span class="mono">06:01</span><button class="round" data-dismiss aria-label="关闭影片"><svg><use href="#close"/></svg></button></div>
-  <video id="movie" playsinline controls preload="none" poster="assets/sunset.jpg" aria-label="第一人称定位复盘与地理猜谜教程，内嵌中文字幕" src="film/export/sunset-720p.mp4"></video>
+  <div class="film-head"><strong id="film-name">日落的坐标 · 第二版</strong><span class="mono">08:16</span><button class="round" data-dismiss aria-label="关闭影片"><svg><use href="#close"/></svg></button></div>
+  <video id="movie" playsinline controls preload="none" poster="assets/sunset.jpg" aria-label="第一人称定位复盘与地理猜谜教程，内嵌中文字幕" src="film/v2/export/sunset-v2.mp4"></video>
   <div class="film-chapters" aria-label="选择影片章节">
     <button data-seek="0"><span>00:00</span>寻找栈桥</button>
-    <button data-seek="241.467"><span>04:01</span>制作档案</button>
-    <button data-seek="285.567"><span>04:45</span>入门教程</button>
-    <button data-seek="351.167"><span>05:51</span>尾声</button>
+    <button data-seek="363.600"><span>06:03</span>制作档案</button>
+    <button data-seek="408.000"><span>06:48</span>入门教程</button>
+    <button data-seek="477.733"><span>07:57</span>尾声</button>
   </div>
-  <div class="film-notes"><span>Serena 配音 · 原创配乐</span><a href="film/narration.md" download>旁白稿 ↓</a><a href="film/export/sunset-720p.mp4" download>下载影片 ↓</a></div>
+  <div class="film-notes"><span>Serena 配音 · 原创配乐</span><a href="film/v2/narration.md" download>旁白稿 ↓</a><a href="film/v2/export/sunset-v2.mp4" download>下载影片 ↓</a></div>
 </dialog>
 <dialog id="archive">
   <div class="archive-head"><h2>档案库<span>.</span></h2><button class="round" data-dismiss aria-label="关闭档案库"><svg><use href="#close"/></svg></button></div>
-  <div class="archive-tabs choices"><button data-log="0">盲猜</button><button data-log="1">标图</button><button data-log="2">并行检索</button><button data-log="3">实录摘要</button><button data-log="4">证据文件</button></div>
+  <div class="archive-tabs choices"><button data-log="0">盲猜</button><button data-log="1">标图</button><button data-log="2">并行检索</button><button data-log="3">实录摘要</button><button data-log="4">证据文件</button><button data-log="5">全部检索词</button></div>
   <div class="filters"><input type="search" id="query" placeholder="搜索关键词、序号或网址" aria-label="搜索档案"><select id="kind" aria-label="类别"></select></div>
   <div id="count" class="micro" role="status"></div><div id="entries"></div>
 </dialog>

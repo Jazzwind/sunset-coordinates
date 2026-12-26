@@ -4,12 +4,15 @@
 !/.nojekyll
 !/index.html
 !/README.md
+!/WORKFLOW.md
 !/sightlines.html
 !/assets/
 !/records/
 !/evidence/
 !/film/
 !/film/export/
+!/film/v2/
+!/film/v2/export/
 !/assets/app.js
 !/assets/main.css
 !/assets/mark.svg
@@ -35,6 +38,10 @@
 !/film/export/subtitles.vtt
 !/film/export/sunset-720p.mp4
 !/film/narration.md
+!/film/v2/export/subtitles.srt
+!/film/v2/export/subtitles.vtt
+!/film/v2/export/sunset-v2.mp4
+!/film/v2/narration.md
 !/records/checksums.txt
 !/records/history.js
 !/records/offset.kml

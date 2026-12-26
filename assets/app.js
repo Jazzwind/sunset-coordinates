@@ -132,6 +132,47 @@ all('[data-dismiss]').forEach(b=>on(b,()=>b.closest('dialog').close()));
 [lb,archive].forEach(el=>on(el,e=>{if(e.target===el&&e.clientX<el.getBoundingClientRect().left)el.close()}));
 const logs=[...record.rounds,record.parallel.flatMap((branch,i)=>branch.log.map((v,j)=>({...v,key:'B'+(i+1)+'-'+String(j+1).padStart(3,'0'),branch:branch.name})))];
 const raw=record.dialog;let category=0;
+// Keep every quoted search term tied to its first-round log entry.
+const eventNotes={
+ 'I-003':['沙巴','这一步启动了专门查沙巴码头的分支，早于主线第一条搜图记录。分支里的检索有自己的编号。'],
+ 'I-006':['brunei kampong ayer','第一条主线搜图记录从文莱甘榜亚逸入手。水上高脚屋、带顶的通道、栈桥和日落都出现在搜索词里。'],
+ 'I-007':['mabul',$('#audit-note').textContent],
+ 'I-010':['kelong restaurant','这时主线才转去查民丹岛、巴淡岛的水上餐厅。在此之前，马布岛和加雅岛都已出现在搜索词里。'],
+ 'I-018':['scuba junkie','搜了几座岛上的潜水中心后，我开始找 Scuba Junkie 栈桥的航拍图。这里还没有选定相机所在的码头。'],
+ 'I-020':['Borneo divers','这次查的是 Borneo Divers 的新码头、带顶通道和屋顶。两家潜店的名字都已有了，照片里到底拍到谁，还要另找证据。'],
+ 'I-021':['潜水气瓶','这是我第一次在进度里说出气瓶猜想。记录能告诉你我什么时候说了这句话，不能说明我最早什么时候注意到这些圆筒。'],
+ 'I-037':['有差别','即使已经搜到两家潜店，低倍卫星图仍然对不上。后面放大重看，才发现平台后方还藏着一排长屋。']
+};
+const moments=all('[data-moment]');
+let eventIndex=moments.findIndex(b=>b.getAttribute('aria-pressed')==='true');
+function showMoment(i){
+ eventIndex=(i+moments.length)%moments.length;
+ const key=moments[eventIndex].dataset.moment;
+ const row=logs[0].find(item=>item.key===key);
+ if(!row)return;
+ const [needle,description]=eventNotes[key],source=$('#audit-key');
+ const start=row.label.toLowerCase().indexOf(needle.toLowerCase());
+ if(start<0)source.textContent=row.label;
+ else source.replaceChildren(row.label.slice(0,start),node('mark','',row.label.slice(start,start+needle.length)),row.label.slice(start+needle.length));
+ moments.forEach((button,j)=>button.setAttribute('aria-pressed',j===eventIndex));
+ source.dataset.evidence=$('#audit-help').dataset.evidence=key;
+ source.lang=row.cat==='搜图'?'en':'zh-Hans';
+ text('#audit-index',String(eventIndex+1).padStart(2,'0')+' / '+String(moments.length).padStart(2,'0'));
+ text('#audit-cat',key+'　/　'+row.cat);
+ text('#audit-note',description);
+ text('#audit-help','在档案中查看 '+key+' ↗');
+}
+moments.forEach((b,i)=>{
+ on(b,()=>showMoment(i));
+ b.addEventListener('keydown',e=>{
+  const next={ArrowLeft:i-1,ArrowRight:i+1,ArrowUp:i-1,ArrowDown:i+1,Home:0,End:moments.length-1}[e.key];
+  if(next===undefined)return;
+  e.preventDefault();showMoment(next);moments[eventIndex].focus();
+ });
+});
+on($('#audit-prev'),()=>showMoment(eventIndex-1));
+on($('#audit-next'),()=>showMoment(eventIndex+1));
+showMoment(eventIndex);
 function addLink(url,txt){
  const el=node('a','',txt);el.href=url;el.target='_blank';el.rel='noreferrer';return el
 }
@@ -173,10 +214,12 @@ function listed(){
  text('#count','公开版 · 含地图、定位数据和两张属性截图，不含相机原片。');
  for(const [t,k,u] of files){const a=addLink(u,'');a.className='file';if(/\.(md|kml|py|txt)$/.test(u))a.download='';a.append(node('span','',t),node('small','',k+' ↗'));entries.append(a)}
 }
+logs[5]=logs.slice(0,3).flat().filter(r=>r.cat==='搜索'||r.cat==='搜图');
 function filterLog(){
- if(category>=3)return;
+ if(category===3||category===4)return;
  const val=q.value.toLowerCase().trim(),range=val.match(/^(i{1,2}|b[1-3])-(\d{3})\.\.\1-(\d{3})$/i);
  const matchLog=o=>{
+  if(category===5&&val==='马布岛')return /mabul|马布岛|馬布島/i.test(o.label);
   if(range){
    const [group,n]=o.key.split('-');
    return group.toLowerCase()===range[1]&&Number(n)>=Number(range[2])&&Number(n)<=Number(range[3]);
@@ -184,7 +227,7 @@ function filterLog(){
   return [o.key,o.branch,o.label,o.url,o.detail,o.cat].join(' ').toLowerCase().includes(val);
  };
  const selected=logs[category].filter(o=>(!kind.value||kind.value===o.cat||kind.value==='失败'&&!o.ok)&&matchLog(o));
- text('#count','显示 '+selected.length+' / '+logs[category].length+' 项　·　按操作顺序排列，含重试');
+ text('#count','显示 '+selected.length+' / '+logs[category].length+' 项　·　'+(category===5?(val==='马布岛'?'含 Mabul、马布岛、馬布島':'按主线、标图、并行分组，含重试'):'按操作顺序排列，含重试'));
  const frag=document.createDocumentFragment();
  for(const row of selected){
   const a=node('article');a.append(node('div','tag'+(row.ok?'':' fail'),[row.key,row.branch,row.cat,row.ok?'':'未成功'].filter(Boolean).join('　/　')));
@@ -196,13 +239,15 @@ function filterLog(){
  entries.replaceChildren(frag);entries.scrollTop=0
 }
 function switchTab(i,idx=0){
- category=i;all('[data-log]').forEach((b,k)=>b.setAttribute('aria-pressed',i===k));$('.filters').hidden=i>=3;
+ category=i;all('[data-log]').forEach((b,k)=>b.setAttribute('aria-pressed',i===k));$('.filters').hidden=i===3||i===4;
+ $('.archive-tabs').scrollLeft=i===5?$('.archive-tabs').scrollWidth:0;
  entries.replaceChildren();entries.scrollTop=0;q.value='';kind.replaceChildren(new Option('全部类别',''));
- if(i<3){for(const c of new Set(logs[i].map(o=>o.cat)))kind.add(new Option(c,c));if(logs[i].some(o=>!o.ok))kind.add(new Option('仅失败','失败'));filterLog()}
+ if(i<3||i===5){for(const c of new Set(logs[i].map(o=>o.cat)))kind.add(new Option(c,c));if(logs[i].some(o=>!o.ok))kind.add(new Option('仅失败','失败'));filterLog()}
  else if(i===3)quotes(idx);else listed()
 }
 all('[data-log]').forEach((b,i)=>on(b,()=>switchTab(i)));q.addEventListener('input',filterLog);kind.addEventListener('change',filterLog);
 function openLog(i=0,idx=0){archive.showModal();switchTab(i,idx)}
+all('[data-query-set]').forEach(b=>on(b,()=>{openLog(5);q.value=b.dataset.querySet==='island'?'马布岛':'';filterLog()}));
 all('[data-evidence]').forEach(b=>on(b,()=>{
  const reference=b.dataset.evidence;
  openLog(reference.startsWith('B')?2:0);
