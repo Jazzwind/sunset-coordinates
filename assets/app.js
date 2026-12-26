@@ -211,3 +211,15 @@ all('[data-evidence]').forEach(b=>on(b,()=>{
 }));
 all('[data-open]').forEach(b=>on(b,()=>openLog()));all('[data-quote]').forEach(b=>on(b,()=>openLog(3,+b.dataset.quote)));
 
+const screening=$('#screening'),movie=$('#movie'),chapters=all('[data-seek]');
+function startFilm(){movie.play().catch(()=>{/* Native controls remain available if autoplay is unavailable. */})}
+on($('#play-film'),()=>{screening.showModal();startFilm()});
+screening.addEventListener('close',()=>movie.pause());
+on(screening,e=>{if(e.target!==screening)return;const r=screening.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)screening.close()});
+chapters.forEach(b=>on(b,()=>{movie.currentTime=Number(b.dataset.seek);startFilm()}));
+function chapterUI(){
+ const current=chapters.filter(b=>+b.dataset.seek<=movie.currentTime+.002).at(-1);
+ for(const b of chapters)b.setAttribute('aria-pressed',String(b===current))
+}
+movie.addEventListener('timeupdate',chapterUI);chapterUI();
+

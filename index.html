@@ -22,7 +22,10 @@
 <header id="topbar">
   <a class="identity" href="#top"><img src="assets/mark.svg" width="36" height="36" alt=""><span>AI 地理猜谜</span></a>
   <nav aria-label="章节"><a href="#clue">读图</a><a href="#search">检索</a><a href="#geometry">取景</a><a href="#verdict">揭晓</a></nav>
-  <button class="access" data-open="archive"><svg><use href="#files"/></svg>档案库<span class="archive-count">001</span></button>
+  <div class="utilities">
+    <button class="access" id="play-film" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20Z" fill="currentColor" stroke="none"/></svg>影片</button>
+    <button class="access" data-open="archive"><svg><use href="#files"/></svg>档案库<span class="archive-count">001</span></button>
+  </div>
   <div class="progress"></div>
 </header>
 <main>
@@ -261,6 +264,17 @@
 </section>
 </main>
 <footer><div class="wrap"><div class="footer-heading">每一步，都有迹可循<span>.</span></div><div class="actions"><button class="primary" data-open="archive">查看检索记录 <svg><use href="#arrow"/></svg></button><a class="textbtn" href="README.md" download>下载 Markdown <svg class="down"><use href="#arrow"/></svg></a></div><div class="bottom"><span class="mono">AI 地理猜谜　/　001　</span><a href="#top">回到开头 ↑</a></div></div></footer>
+<dialog id="screening" aria-labelledby="film-name">
+  <div class="film-head"><strong id="film-name">日落的坐标</strong><span class="mono">06:01</span><button class="round" data-dismiss aria-label="关闭影片"><svg><use href="#close"/></svg></button></div>
+  <video id="movie" playsinline controls preload="none" poster="assets/sunset.jpg" aria-label="第一人称定位复盘与地理猜谜教程，内嵌中文字幕" src="film/export/sunset-720p.mp4"></video>
+  <div class="film-chapters" aria-label="选择影片章节">
+    <button data-seek="0"><span>00:00</span>寻找栈桥</button>
+    <button data-seek="241.467"><span>04:01</span>制作档案</button>
+    <button data-seek="285.567"><span>04:45</span>入门教程</button>
+    <button data-seek="351.167"><span>05:51</span>尾声</button>
+  </div>
+  <div class="film-notes"><span>Serena 配音 · 原创配乐</span><a href="film/narration.md" download>旁白稿 ↓</a><a href="film/export/sunset-720p.mp4" download>下载影片 ↓</a></div>
+</dialog>
 <dialog id="archive">
   <div class="archive-head"><h2>档案库<span>.</span></h2><button class="round" data-dismiss aria-label="关闭档案库"><svg><use href="#close"/></svg></button></div>
   <div class="archive-tabs choices"><button data-log="0">盲猜</button><button data-log="1">标图</button><button data-log="2">并行检索</button><button data-log="3">实录摘要</button><button data-log="4">证据文件</button></div>

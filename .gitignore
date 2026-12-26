@@ -8,6 +8,8 @@
 !/assets/
 !/records/
 !/evidence/
+!/film/
+!/film/export/
 !/assets/app.js
 !/assets/main.css
 !/assets/mark.svg
@@ -29,6 +31,10 @@
 !/evidence/review-result.jpg
 !/evidence/review-roof.jpg
 !/evidence/review-wide.jpg
+!/film/export/subtitles.srt
+!/film/export/subtitles.vtt
+!/film/export/sunset-720p.mp4
+!/film/narration.md
 !/records/checksums.txt
 !/records/history.js
 !/records/offset.kml
