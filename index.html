@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#101112">
+<title>日落的坐标 ｜ AI 地理猜谜 · 001</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/main.css">
+<script defer src="records/history.js"></script>
+<script defer src="assets/app.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7.5-7.5L20 12l-7.5 7.5"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="files" viewBox="0 0 24 24"><path d="M2 5h7l2.5 3H22v12H2zM2 11h20"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</svg>
+<header id="topbar">
+  <a class="identity" href="#top"><img src="assets/mark.svg" width="36" height="36" alt=""><span>AI 地理猜谜</span></a>
+  <nav aria-label="章节"><a href="#clue">读图</a><a href="#search">检索</a><a href="#geometry">取景</a><a href="#verdict">揭晓</a></nav>
+  <button class="access" data-open="archive"><svg><use href="#files"/></svg>档案库<span class="archive-count">001</span></button>
+  <div class="progress"></div>
+</header>
+<main>
+<section id="top" class="hero">
+  <img class="hero-photo" src="assets/sunset.jpg" alt="橘红色的晚霞下，几座木屋在海面连成一排" fetchpriority="high">
+  <div class="veil"></div>
+  <div class="hero-copy">
+    <div class="sup mono"><i></i> FIELD NOTES <span>/</span> 001</div>
+    <h1>日落的坐标<span>.</span></h1>
+    <p>只看一张照片，能找到拍照的人站在哪里吗？</p>
+    <div class="actions"><a href="#clue" class="primary">开始推理 <svg><use href="#arrow"/></svg></a><button class="textbtn" data-view="assets/sunset.jpg" data-title="题图画面 · 揭晓后由原片复现"><svg><use href="#expand"/></svg>查看全图</button></div>
+  </div>
+  <div class="dial" aria-hidden="true">
+    <svg viewBox="-155 -155 310 310" id="dial"></svg>
+  </div>
+  <div class="hero-foot mono">
+    <a href="#clue"><svg><use href="#arrow"/></svg> 向下探索</a>
+    <div class="signal"><i></i><i></i><i></i><i></i><i></i></div>
+    <span>PMLHKL.JPG　/　4 : 3</span>
+  </div>
+</section>
+<section id="clue" class="chapter wrap">
+  <div class="eyebrow"><b>01</b> VISUAL CLUES</div>
+  <div class="intro"><h2>从一盏灯开始<span>.</span></h2><p>没有路牌，也没有能读清的字。右下角那一排反光的小突起，把搜索范围从水上村落缩小到了潜水码头。</p></div>
+  <div class="lens" id="lens">
+    <img id="lens-image" src="assets/sunset.jpg" alt="照片局部放大" loading="lazy">
+    <div class="cross"></div><div class="corner tl"></div><div class="corner br"></div>
+    <span id="lens-id" class="mono"></span>
+    <label class="bright"><input type="checkbox" checked id="bright"> 提亮暗部</label>
+  </div>
+  <div class="lensnav">
+    <div class="choices" id="clue-options">
+      <button data-clue="0" aria-pressed="true"><em>01</em> 反光圆筒</button><button data-clue="1"><em>02</em> 长廊斜撑</button><button data-clue="2"><em>03</em> 四扇窗</button><button data-clue="3"><em>04</em> 屋脊</button>
+    </div>
+    <p id="clue-text" aria-live="polite"></p>
+  </div>
+  <div class="quote"><div class="mono">THE BRIEF <span>／</span> 题面摘要</div><blockquote>只给一张照片，你能找到拍摄位置吗？</blockquote><p>盲猜期间，只看聊天里这张照片的画面。原始照片和题目图片两个文件夹都不能打开。</p><button class="link" data-quote="0">查看出题规则 <svg><use href="#arrow"/></svg></button></div>
+</section>
+<section id="search" class="chapter tint">
+<div class="wrap">
+  <div class="eyebrow"><b>02</b> FIELD SEARCH</div>
+  <div class="intro"><h2>沿海岸线，找栈桥<span>.</span></h2><p>我先把照片里的建筑翻成能搜的词。搜“海上日落”会找到很多相似的颜色。可我要找的，是同一排屋顶。</p></div>
+  <div class="search-trail">
+    <div class="trail-intro">
+      <div><div class="micro mono">01　/　IMAGE SEARCH</div><h3>先找水屋。<br>再想它是做什么的。</h3></div>
+      <p>我在图片搜索里输入文字，没有上传照片。下面是当时试过的三种建筑用途。点记录编号，可以核对原始搜索词。</p>
+    </div>
+    <div class="hypotheses">
+      <article>
+        <svg viewBox="0 0 300 100" class="sketch" role="img" aria-label="水村的多座高脚屋和通道示意">
+          <path class="sea" d="M9 87h282m-268 7h40m120 0h87M100 94h53"/>
+          <path d="M30 72h240m-229-9h47V36H41Zm79 0h57V30h-57ZM211 63h47V37h-47ZM44 64v18m15-18v18m25-18v18m40-18v18m24-18v18m25-18v18m42-18v18m21-18v18m18-18v18M88 56h32m57 0h34M57 63V45h14v18m63-22h29v10h-29zM226 63V46h14v17"/>
+          <path class="high" d="M31 36 52 19H77L98 36ZM109 30 132 10H165L188 30ZM201 37 222 20h25L268 37Z"/>
+        </svg>
+        <button class="ref" data-evidence="I-006..I-009">I-006 – 009 ↗</button>
+        <h4>文莱水村，还是沙巴水屋？</h4>
+        <p>把木桩、连廊和水屋放在一起搜，我先查了文莱的甘榜亚逸，再看沙巴的水上度假村和加雅岛。高脚屋能解释木桩，解释不了灯下那排圆筒。</p>
+        <code lang="en">water village covered walkways stilt houses jetty sunset brunei kampong ayer tourist gallery chalets</code>
+      </article>
+      <article>
+        <svg viewBox="0 0 300 100" class="sketch" role="img" aria-label="由长桥通往海上餐厅的候选布局示意">
+          <path class="sea" d="M9 87h282m-251 7h81m30 0h42m26 0h39"/>
+          <path d="M18 66h260m-265 6H281M37 72v10m31-10v10m31-10v10m31-10v10m31-10v10m31-10v10m31-10v10m31-10v10M147 65V37h116v28m-98-28v28m80-28v28m-63-28v28m47-28v28m-30-28v28m13-28v28M22 55v10m31-10v10m31-10v10m31-10v10m-93-9h125"/>
+          <path class="high" d="M132 37 163 10H248L278 37ZM163 10 182 37m66-27-19 27"/>
+        </svg>
+        <button class="ref" data-evidence="I-010..I-014">I-010 – 014 ↗</button>
+        <h4>换个词，查海上餐厅。</h4>
+        <p>接着搜印尼民丹岛和巴淡岛的 <i lang="en">kelong</i>，再查马来西亚架在水上的餐厅、德拉旺的木桥。一个大屋顶加一条长桥，仍少了照片里一长一短两段屋脊。</p>
+        <code lang="en">Bintan Batam resort Indonesia kelong restaurant sunset covered bridge walking over water</code>
+      </article>
+      <article>
+        <svg viewBox="0 0 300 100" class="sketch" role="img" aria-label="潜水中心的分段屋脊以及气瓶假设示意">
+          <path class="sea" d="M9 87h282M23 94h35m30 0h80m64 0h36"/>
+          <path d="M12 66H283M16 72h263M29 72v10m32-10v10m32-10v10m32-10v10m32-10v10m32-10v10m32-10v10m32-10v10M26 38v28m53-28v28m22-28v28m79-28v28m34-28v28m52-28v28M111 46h10v10h-10zm16 0h10v10h-10zm16 0h10v10h-10zm16 0h10v10h-10zM181 43h33m-17 0v23m-7-23 7 8 7-8"/>
+          <path class="high" d="M14 38 37 22H68L91 38ZM88 38 104 22H177L193 38ZM201 38 241 13 281 38ZM224 62V50a3 3 0 0 1 6 0v12Zm12 0V50a3 3 0 0 1 6 0v12Zm12 0V50a3 3 0 0 1 6 0v12Z"/>
+        </svg>
+        <button class="ref" data-evidence="I-015..I-021">I-015 – 021 ↗</button>
+        <h4>如果圆筒是潜水气瓶呢？</h4>
+        <p>我改搜潜水中心的码头，比较卡帕莱、马布岛、马达京和邦邦岛。马布岛有多家潜店，正好可以检验一个问题。人站在邻近栈桥，能不能拍到这一排房子的侧面？</p>
+        <code lang="en">Borneo divers Mabul island new jetty covered walkway dive centre roof aerial view</code>
+      </article>
+    </div>
+    <small class="sketch-note">线稿只示意当时考虑的建筑布局。相似的构造可以出现在很多地方，其他候选仍有可能。</small>
+    <div class="parallel">
+      <div><strong>还有三路检索在同时进行。</strong><p>一组从沙巴的交叉栏杆找，一组另查文莱水上学校，一组连马尔代夫的机场栈桥也查了。这里保留各自最初的检索记录。</p></div>
+      <div class="branches">
+        <button data-evidence="B1-001..B1-009"><span>沙巴 · 水上度假村</span><em>X railing　↗</em></button>
+        <button data-evidence="B2-001..B2-009"><span>文莱 · 水上学校</span><em>school　↗</em></button>
+        <button data-evidence="B3-001..B3-009"><span>马尔代夫 · 机场栈桥</span><em>airport jetty　↗</em></button>
+      </div>
+    </div>
+    <div class="trail-intro">
+      <div><div class="micro mono">02　/　GOOGLE MAPS</div><h3>马布岛，差点被我划掉。</h3></div>
+      <p>查到岛屿坐标，我在浏览器打开 Google 地图。头两次查看卫星轮廓都没成功。等到能拖动地图，我从东岸看到北岸，反倒觉得这里不太像。</p>
+    </div>
+    <div class="perspective">
+      <figure>
+        <button data-view="evidence/review-island.jpg" data-title="归档复现 · 马布岛 17 级卫星视图"><img src="evidence/review-island.jpg" loading="lazy" width="1280" height="720" alt="马布岛周围分布着许多向海面延伸的栈桥"></button>
+        <figcaption><span>17 级　/　先看整座岛</span><button class="ref" data-evidence="I-024..I-037">I-024 – 037 ↗</button></figcaption>
+        <p>我沿着海岸逐座比较栈桥的长度和走向。几座主要码头的建筑看起来都挤在尽头，可照片里的房子明明沿着长廊排开。</p>
+      </figure>
+      <figure>
+        <button data-view="evidence/review-roof.jpg" data-title="归档复现 · 西侧栈桥屋脊 20 级卫星视图"><img src="evidence/review-roof.jpg" loading="lazy" width="1280" height="720" alt="沿着 T 形平台朝岸走，能看出接连的长屋"></button>
+        <figcaption><span>20 级　/　沿桥往岸上看</span><button class="ref" data-evidence="I-038..I-044">I-038 – 044 ↗</button></figcaption>
+        <p>第一次放大没成功。我核对比例尺，换个位置再双击。顺着 Borneo Divers 的 T 形平台往岸边看，才发现桥旁还排着长屋。这个候选值得再查。</p>
+      </figure>
+    </div>
+    <small class="sketch-note">归档时按原地图中心重新截图。点击放大可看图层、地名和比例尺。</small>
+    <div class="trail-intro">
+      <div><div class="micro mono">03　/　CROSS-CHECK</div><h3>可是，顶棚去哪了？</h3></div>
+      <p>轮廓越像，就越要找对不上的地方。我在 SabahTravel 的航拍里发现，长屋和主平台之间有一截桥面露在外面。题图同一方向却有一道连续的屋檐。</p>
+    </div>
+    <div class="challenge">
+      <div class="challenge-art">
+        <figure><button data-view="evidence/review-air.jpg" data-title="归档复现 · SabahTravel 公开航拍"><img loading="lazy" width="1280" height="720" src="evidence/review-air.jpg" alt="航拍照片中部，上方长屋下有一小段露天通道"></button><figcaption>公开航拍　/　画面上方中央，长屋与平台之间</figcaption></figure>
+        <figure><button class="strip-shot" data-view="assets/sunset.jpg" data-title="题图画面 · 长屋右侧的疑似顶棚"><img loading="lazy" width="4096" height="3072" src="assets/sunset.jpg" alt="照片右侧横跨多根立柱的连续深色屋檐"></button><figcaption>题图局部　/　四扇窗与亮灯平台之间</figcaption></figure>
+      </div>
+      <ol class="chase">
+        <li><div><strong>换语言，找翻修线索</strong><button class="ref" data-evidence="I-049..I-061">I-049 – 061 ↗</button></div><p>用英文搜 <i lang="en">roof renovation</i>，再用繁体中文搜“棧橋”和“有顶棚”。对照<a href="https://borneodivers.com.my/wp-content/uploads/2026/04/BDMR-Map-Mobile-1080x1920-2.jpg" target="_blank" rel="noreferrer">官方平面图</a>、日间实拍和不同角度的航拍，仍看不出这里何时加过顶。</p></li>
+        <li><div><strong>转动全景，找侧脸</strong><button class="ref" data-evidence="I-064..I-093">I-064 – 093 ↗</button></div><p>地图图库有浏览限制。我转向公开全景，从相邻栈桥朝西北看，再切到对面核对栏杆。还试过<a href="https://www.google.com/search?tbm=isch&amp;q=Scuba+Junkie+Mabul+sunset+view+jetty+Borneo+Divers+sunset+2025" target="_blank" rel="noreferrer">谷歌图片</a>，希望有人拍过同一片落日。</p></li>
+        <li><div><strong>翻住客照片，数窗户</strong><button class="ref" data-evidence="I-103..I-127">I-103 – 127 ↗</button></div><p>限定 <i lang="en">site:trip.com</i> 找到<a href="https://us.trip.com/hotels/semporna-hotel-detail-1723244/borneo-divers-mabul-resort/photo.html" target="_blank" rel="noreferrer">旅客相册</a>，按海滩、码头和外观翻找。一次检查实拍照片墙失败了。继续换分类查，也没找到能同时核对四扇窗和顶棚的同角度照片。</p></li>
+        <li><div><strong>给没查清的地方留个问号</strong><button class="ref" data-evidence="I-129..I-137">I-129 – 137 ↗</button></div><p>我用 <i lang="en">site:youtube.com</i> 加日期条件找较新的步行视频。另一次打开 Tripadvisor 的落日图也未成功。直到交卷，顶棚有没有改建仍未证实。</p></li>
+      </ol>
+    </div>
+    <div class="pivot">
+      <div class="micro mono">04　/　REVERSE VIEW</div>
+      <h3>把视线掉个头。</h3>
+      <p>我一直在找照片里的房子。现在换个问题，海面上哪一处能同时看见它们？我从西侧的屋顶沿海面向东挪动地图，放大红顶露台，再对照商户名，分清它和更东侧的 SWV 潜水中心。最后在露台西沿右键读取坐标。</p>
+      <div class="pivot-links"><button class="ref" data-evidence="I-138..I-149">原始机位核对　I-138 – 149 ↗</button><button class="ref" data-evidence="failed">查看盲猜中失败的 5 次操作 ↗</button></div>
+    </div>
+  </div>
+  <div class="replay-heading"><h3>回看地图上的七个画面。</h3><p>以下画面在揭晓后回到原链接复现。前四张对应盲猜过程，后三张对应交卷后的卫星标图。</p></div>
+  <div id="atlas">
+    <div class="frame" id="scene"><button id="stage-open" aria-label="放大当前复核截图"><img alt="" src="evidence/review-island.jpg" id="stage" loading="lazy"></button></div>
+    <div class="steps" id="steps" aria-label="浏览复核证据"></div>
+    <div class="replay">
+      <div class="replay-body" aria-live="polite"><div class="micro mono" id="stage-meta"></div><h3 id="stage-title"></h3><p id="stage-text"></p><a class="link" id="stage-src" target="_blank" rel="noreferrer">打开来源 <svg><use href="#arrow"/></svg></a></div>
+      <div class="replay-actions"><button class="round flip" aria-label="上一张" id="prev"><svg><use href="#arrow"/></svg></button><button class="round" aria-label="下一张" id="next"><svg><use href="#arrow"/></svg></button></div>
+    </div>
+  </div>
+  <div class="sources">
+    <a href="https://borneodivers.com.my/guest-information-guide/" target="_blank" rel="noreferrer"><small>西侧 · 被摄方向</small><strong>Borneo Divers</strong><span>住客指南把潜水站、压缩机房和相机房列在码头区域。右侧灯下的圆筒有了合理解释。</span><svg><use href="#arrow"/></svg></a>
+    <a href="https://www.scuba-junkie.com/mabul-beach-resort/" target="_blank" rel="noreferrer"><small>东侧 · 候选机位</small><strong>Scuba Junkie</strong><span>东侧有另一座伸入海中的栈桥。度假村介绍提到，那里正是欣赏日落的地方。</span><svg><use href="#arrow"/></svg></a>
+  </div>
+  <button class="link browse" data-open="archive">查看逐项检索式和浏览器记录 <svg><use href="#arrow"/></svg></button>
+</div>
+</section>
+<section id="geometry" class="chapter wrap">
+  <div class="eyebrow"><b>03</b> LINE OF SIGHT</div>
+  <div class="intro"><h2>两段屋脊，<br>一个尖顶<span>.</span></h2><p>从东边的红顶平台朝西偏北看，卫星图里由下往上的三段屋脊，会依次出现在照片的左、中、右。选一个字母，对照两个视角。</p></div>
+  <div class="ribbon">
+    <img src="assets/sunset.jpg" alt="水上建筑从左到右的位置" loading="lazy">
+    <svg viewBox="0 0 3669 590" preserveAspectRatio="none" class="trace" aria-hidden="true">
+      <path data-piece="0" d="M376 337 692 251 1068 249 1340 334"/>
+      <path data-piece="1" d="M1384 334 1555 252 2195 248 2364 332"/>
+      <path data-piece="2" d="M3205 330 3527 198 3669 254"/>
+    </svg>
+    <button data-r="0" aria-label="查看左侧短屋脊">A</button><button data-r="1" aria-label="查看中间长屋脊">B</button><button data-r="2" aria-label="查看右侧尖顶">C</button>
+  </div>
+  <div id="linked">
+    <div class="sat">
+      <img src="evidence/mabul-basemap.jpg" alt="交卷时保存的卫星底图" loading="lazy">
+      <svg viewBox="0 0 1104 640" class="roof-svg" aria-label="从东侧的机位分别连到三个屋顶">
+        <path d="M770 418 161 414 239 120Z" fill="#ff8530" opacity=".12"/>
+        <path d="M161 414 770 418 239 120" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2" stroke-dasharray="8 8"/>
+        <g data-piece="0"><path d="M770 418 222 350"/><polygon points="186,374 218,313 257,334 223,392"/><path d="M215 364 231 335"/></g>
+        <g data-piece="1"><path d="M770 418 250 278"/><polygon points="215,309 257,241 280,256 240,323"/><path d="M237 300 263 256"/></g>
+        <g data-piece="2"><path d="M770 418 344 186"/><polygon points="308,191 324,157 379,188 360,221"/><path d="M330 178 358 193"/></g>
+        <circle cx="770" cy="418" r="17" fill="#ff7134" stroke="#fff" stroke-width="4"/><circle cx="770" cy="418" r="5" fill="white"/>
+        <path d="M770 396V343" stroke="white" stroke-width="2"/>
+        <rect x="651" y="289" rx="9" width="238" height="55" fill="#111517"/><text x="770" y="326" font-weight="700" font-size="25" text-anchor="middle" fill="white">Scuba Junkie</text>
+      </svg>
+      <button data-r="0" aria-label="卫星图短屋脊">A</button><button data-r="1" aria-label="卫星图长屋脊">B</button><button data-r="2" aria-label="卫星图尖顶">C</button>
+    </div>
+    <div class="roof-notes"><div class="choices" id="ridge-tabs"><button data-r="0">A</button><button data-r="1">B</button><button data-r="2">C</button></div><div aria-live="polite"><h3 id="roof-title"></h3><p id="roof-body"></p><dl><div><dt>照片横坐标</dt><dd id="observed"></dd></div><div><dt>交卷投影</dt><dd id="fitted"></dd></div></dl><small>横坐标以宽 3669 像素的聊天画面为准。</small></div></div>
+  </div>
+  <div class="evidence-actions"><button class="link" data-view="evidence/mabul-satellite.png" data-title="交卷原件 · 三处屋面与取景范围">查看原版卫星标注 <svg><use href="#expand"/></svg></button><a class="link" href="evidence/mabul-satellite.kml" download>下载 KML <svg class="down"><use href="#arrow"/></svg></a></div>
+  <div class="original"><div><div class="micro mono">ORIGINAL / 01</div><h3>为什么是这个角度？</h3><p>用 A、B 的四个端点求出视角，把 C 留到最后检查。两个端点的投影只差约 4 像素，足以让一段屋脊看起来像一个尖顶。</p><p>还有一处偏差。投影的尖顶比照片偏右约 55 像素。旧航拍里也有一段露天的通道，连续顶棚的差异仍未解释。</p><a class="link" href="sightlines.html" target="_blank">单独打开交卷双图 <svg><use href="#arrow"/></svg></a></div><button class="double" data-view="assets/sightlines.svg" data-title="第一轮图表 · 短屋脊、长屋脊与尖顶"><img loading="lazy" src="assets/sightlines.svg" alt="原始取景双图"></button></div>
+</section>
+<section class="answer" id="verdict">
+  <div class="wrap">
+    <div class="eyebrow"><b>04</b> THE PIN</div>
+    <h2>马布岛北岸<span>.</span></h2><p>马来西亚　/　沙巴　/　仙本那</p>
+    <div class="pintext mono">4.24877° N　118.63200° E</div><div class="pin-note">Scuba Junkie 栈桥西沿　 ·　 镜头朝向约 285°</div>
+    <div class="actions"><button id="reveal" class="primary" aria-controls="answer-reveal" aria-expanded="false">揭晓原片 GPS <svg><use href="#arrow"/></svg></button><button data-quote="1" class="textbtn">交卷摘要 <svg><use href="#plus"/></svg></button></div>
+  </div>
+</section>
+<section id="answer-reveal" class="chapter wrap" hidden tabindex="-1">
+  <div class="eyebrow"><b>05</b> GPS CHECK</div>
+  <div class="result"><div><span class="micro mono">交卷坐标与手机记录点的水平距离</span><strong><span id="meters">17.44</span><em> m</em></strong></div>
+    <div><h3>猜中了同一座栈桥。</h3><blockquote>拍摄者确认站在 Scuba Junkie 栈桥上，当时拍的是隔壁潜店的码头。具体站在栈桥的哪一处，已经记不清了。</blockquote><small>据拍摄者揭晓时的说明整理。</small></div>
+  </div>
+  <div class="offset-panel">
+    <div class="gps-map">
+      <img src="evidence/mabul-basemap.jpg" alt="交卷图钉与手机记录点的相对位置">
+      <svg viewBox="0 0 1104 640" aria-label="手机记录点在交卷点东北约十七米处"><path d="M769.72 418.33 819.48 387.22" stroke="#111" stroke-width="9"/><path d="M769.72 418.33 819.48 387.22" stroke="white" stroke-width="4" stroke-dasharray="7 5"/><path d="M769 418H662L615 465H519" stroke="white" stroke-width="2" fill="none"/><path d="M819.48 387.22V312L870 260" stroke="white" stroke-width="2" fill="none"/><circle cx="769.72" cy="418.33" r="11" fill="#ff7e39" stroke="white" stroke-width="3"/><circle cx="819.48" cy="387.22" r="11" fill="#67e4d5" stroke="#10201e" stroke-width="3"/>
+      <g fill="#101213"><rect x="399" y="437" width="151" height="57" rx="8"/><rect x="798" y="217" width="214" height="56" rx="8"/></g><g font-size="28" font-weight="700" text-anchor="middle"><text x="474" y="475" fill="#ff915a">交卷点</text><text x="905" y="255" fill="#67e4d5">手机 GPS</text></g></svg>
+    </div>
+    <div class="gps-data">
+      <div class="loc"><span>交卷点</span><strong>4.248770000, 118.632000000</strong></div>
+      <div class="loc cyan"><span>原片记录点</span><strong>4.248853194, 118.632133472</strong></div>
+      <p>从交卷点向东 14.82 米、向北 9.20 米，便是手机记录点。两点连线的方位角为 58.17°。</p>
+      <button class="link" data-view="assets/offset.svg" data-title="WGS84 · 水平偏移分解">看距离分解 <svg><use href="#expand"/></svg></button>
+    </div>
+  </div>
+  <div class="metadata"><div><h3>回到快门那一刻。</h3><p>原片和两张属性截图的 11 项信息一致。GPS 时间早于快门 4.56 秒，文件没有记录水平定位精度或镜头方向。17.44 米是两组坐标的间距，实际站位仍有不确定性。</p><dl>
+    <div><dt>拍摄时间</dt><dd>2026.04.17　18:35:41.56</dd></div><div><dt>设备</dt><dd>OPPO Find X9 Pro</dd></div><div><dt>镜头</dt><dd>16.53 mm　ƒ/2.1　等效 70 mm</dd></div><div><dt>GPS 纬度</dt><dd>4° 14′ 55.8715″ N</dd></div><div><dt>GPS 经度</dt><dd>118° 37′ 55.6805″ E</dd></div>
+  </dl></div>
+  <div class="screens"><button data-view="evidence/properties.png" data-title="文件属性 · 拍摄时间和分辨率"><img src="evidence/properties.png" alt="拍摄时间和尺寸"><span>属性 01　↗</span></button><button data-view="evidence/gps.png" data-title="文件属性 · 镜头和 GPS"><img src="evidence/gps.png" alt="镜头和 GPS"><span>属性 02　↗</span></button></div></div>
+  <div class="rerun"><div><div class="micro mono">REPLAY　/　揭晓后复算</div><h3>如果换到手机记录点？</h3><p>沿两点连线拖动机位，观察右边的尖顶。手机点让 A、B 的位置更准，但 C 的两端分开了。只靠这些轮廓，仍不能唯一确定站位。</p>
+    <div class="sim-map">
+      <svg viewBox="0 0 540 220" id="sim-plot" role="img" aria-label="复算机位在两点之间沿直线移动的模拟图">
+        <path d="M2 174 115 174 115 22 538 22M2 22H538V174H2Z" fill="none" stroke="#ffffff15"/>
+        <path d="M437 50h69m-35-24v49" stroke="#ffffff47" stroke-dasharray="3 4"/>
+        <path d="M145 170 356 39" fill="none" stroke="#cbd2d7" stroke-width="1.2" stroke-dasharray="4 5"/>
+        <g font-size="16" fill="#d4d4d4" font-family="Consolas, monospace">
+          <text x="145" y="199" text-anchor="middle">交卷点</text>
+          <text x="375" y="45" fill="#67e4d5">EXIF</text>
+          <text x="478" y="43" fill="#999">N</text>
+        </g>
+        <circle cx="145" cy="170" r="6" fill="#ff793c"/><circle cx="356" cy="39" r="6" fill="#67e4d5"/>
+        <g id="axis"><path d="M-130 0H0" stroke="#ff793c" stroke-width="3"/><path d="M-133 0 -118 -6 -118 6Z" fill="#ff793c"/><circle r="12" fill="none" stroke="#fff" stroke-width="2"/></g>
+      </svg>
+    </div>
+    <small>虚线示意两点连线，箭头指向重新拟合的镜头方向。中间机位是模拟值。</small>
+  </div>
+    <div class="test">
+      <div class="choices"><button data-mode="0" aria-pressed="true">原交卷点</button><button data-mode="1" aria-pressed="false">手机记录点</button></div>
+      <div class="lab-line"><label for="position">距交卷点</label><output for="position" id="metre">0.00 m</output></div>
+      <input id="position" min="0" max="1000" step="1" value="0" type="range">
+      <div id="projection"></div>
+      <small>局部放大 · 白线为照片尖顶，橙线为 C 两端的投影范围。</small>
+      <dl aria-live="polite"><div><dt>重新拟合的方向 / 视野</dt><dd id="angles"></dd></div><div><dt>A、B 均方根残差</dt><dd id="rms"></dd></div><div><dt>C 中点偏右 / 投影宽</dt><dd id="c-width"></dd></div></dl>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><div class="footer-heading">每一步，都有迹可循<span>.</span></div><div class="actions"><button class="primary" data-open="archive">查看检索记录 <svg><use href="#arrow"/></svg></button><a class="textbtn" href="README.md" download>下载 Markdown <svg class="down"><use href="#arrow"/></svg></a></div><div class="bottom"><span class="mono">AI 地理猜谜　/　001　</span><a href="#top">回到开头 ↑</a></div></div></footer>
+<dialog id="archive">
+  <div class="archive-head"><h2>档案库<span>.</span></h2><button class="round" data-dismiss aria-label="关闭档案库"><svg><use href="#close"/></svg></button></div>
+  <div class="archive-tabs choices"><button data-log="0">盲猜</button><button data-log="1">标图</button><button data-log="2">并行检索</button><button data-log="3">实录摘要</button><button data-log="4">证据文件</button></div>
+  <div class="filters"><input type="search" id="query" placeholder="搜索关键词、序号或网址" aria-label="搜索档案"><select id="kind" aria-label="类别"></select></div>
+  <div id="count" class="micro" role="status"></div><div id="entries"></div>
+</dialog>
+<dialog id="lightbox"><div class="light-top"><span id="caption"></span><div><button class="round" id="scale" aria-label="切换原尺寸"><svg><use href="#expand"/></svg></button><button data-dismiss class="round" aria-label="关闭图像"><svg><use href="#close"/></svg></button></div></div><div id="light-content"><img alt="" id="full"></div></dialog>
+</body>
+</html>

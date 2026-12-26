@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="name desc" width="860" height="713" viewBox="0 0 860 713" font-family="'Segoe UI','PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC',sans-serif" fill="#f6f3ea">
+<title id="name">马布岛北岸 · 取景推算</title>
+<desc id="desc">按卫星图量取的三段屋脊和假设机位的俯视关系。东边的机位向西偏北拍摄，视线与潜水房屋脊 C 接近平行。照片中的两段平屋脊与按机位拟合的投影接近。右端拐角处，预测尖顶位置比照片中稍偏右。</desc>
+<rect width="100%" height="100%" rx="12" fill="#101213"/>
+<text x="22" y="36" font-size="21" font-weight="600">马布岛北岸 · 取景推算</text>
+<g transform="translate(22 49)">
+<rect x="0" y="12" width="816" height="458" rx="10" fill="#131a1b"/>
+<path d="M721.7000851063831,405.9235744680851L232.85106382978725,138.96879432624115L104.9645390070922,344.69929078014184Z" fill="#1b2d2c" stroke="none" stroke-width="0" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M65.48652482269503,369.72056737588656L163.9035460992908,186.23120567375886L193.37304964539007,130.62836879432626" fill="none" stroke="#6c6c69" stroke-width="13.900709219858157" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M65.48652482269503,369.72056737588656L163.9035460992908,186.23120567375886L193.37304964539007,130.62836879432626" fill="none" stroke="#222424" stroke-width="11.900709219858157" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M86.0595744680851,118.9517730496454L132.7659574468085,37.215602836879434L337.3843971631206,131.18439716312056L296.79432624113474,207.36028368794328L188.36879432624113,142.3049645390071L168.3517730496454,171.77446808510638Z" fill="#222424" stroke="#6c6c69" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102.18439716312056,104.49503546099291L126.0936170212766,64.46099290780143L172.24397163120568,90.03829787234042L207.82978723404256,86.14609929078014L271.7730496453901,113.94751773049646L267.32482269503544,185.67517730496454L207.82978723404256,152.86950354609928L189.4808510638298,137.8567375886525L168.90780141843973,143.41702127659573Z" fill="#101213" stroke="#6c6c69" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102.18439716312056,104.49503546099291L135.54609929078015,90.59432624113475L168.90780141843973,121.1758865248227L168.90780141843973,143.41702127659573" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126.0936170212766,64.46099290780143L135.54609929078015,90.59432624113475L153.33900709219859,98.93475177304964L172.24397163120568,90.03829787234042" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M207.82978723404256,86.14609929078014L232.85106382978725,138.96879432624115L207.82978723404256,152.86950354609928" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263.9886524822695,155.64964539007093L267.32482269503544,185.67517730496454" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263.9886524822695,155.64964539007093L281.78156028368795,148.4212765957447" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72.15886524822696,356.3758865248227L107.74468085106383,288.54042553191493L151.6709219858156,311.8936170212766L113.3049645390071,376.9489361702128Z" fill="#101213" stroke="#6c6c69" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72.15886524822696,356.3758865248227L104.9645390070922,344.69929078014184L113.3049645390071,376.9489361702128" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M107.74468085106383,288.54042553191493L122.20141843971632,313.5617021276596L151.6709219858156,311.8936170212766" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104.40851063829787,284.0921985815603L151.1148936170213,208.4723404255319L177.24822695035462,225.15319148936172L132.7659574468085,300.21702127659574Z" fill="#101213" stroke="#6c6c69" stroke-width="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104.40851063829787,284.0921985815603L129.42978723404258,274.63971631205675L132.7659574468085,300.21702127659574" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M151.1148936170213,208.4723404255319L157.7872340425532,225.15319148936172L177.24822695035462,225.15319148936172" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M113.3049645390071,329.1304964539007L721.7000851063831,405.9235744680851" fill="none" stroke="#67e4d5" stroke-width="1" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M143.88652482269504,249.61843971631205L721.7000851063831,405.9235744680851" fill="none" stroke="#67e4d5" stroke-width="1" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M248.41985815602837,147.30921985815604L721.7000851063831,405.9235744680851" fill="none" stroke="#67e4d5" stroke-width="1" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104.9645390070922,344.69929078014184L122.20141843971632,313.5617021276596" fill="none" stroke="#67e4d5" stroke-width="3.3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="104.9645390070922" cy="344.69929078014184" r="2.6" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<circle cx="122.20141843971632" cy="313.5617021276596" r="2.6" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<path d="M129.42978723404258,274.63971631205675L157.7872340425532,225.15319148936172" fill="none" stroke="#67e4d5" stroke-width="3.3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="129.42978723404258" cy="274.63971631205675" r="2.6" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<circle cx="157.7872340425532" cy="225.15319148936172" r="2.6" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<path d="M232.85106382978725,138.96879432624115L263.9886524822695,155.64964539007093" fill="none" stroke="#67e4d5" stroke-width="3.3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="232.85106382978725" cy="138.96879432624115" r="2.6" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<circle cx="263.9886524822695" cy="155.64964539007093" r="2.6" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<text x="13" y="33" text-anchor="start" font-size="13" font-weight="600">Borneo Divers</text>
+<text x="70.28368794326242" y="333.1304964539007" text-anchor="middle" font-size="13" font-weight="600">A</text>
+<text x="103.08936170212766" y="253.61843971631205" text-anchor="middle" font-size="13" font-weight="600">B</text>
+<path d="M253.41985815602837,141.30921985815604L342.6085106382979,93.37446808510639" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="349.6085106382979" y="97.37446808510639" text-anchor="middle" font-size="13" font-weight="600">C</text>
+<text x="792" y="35" text-anchor="middle" font-size="13" font-weight="500">北</text>
+<path d="M792,65L792,43" fill="none" stroke="#f6f3ea" stroke-width="1.2" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M788,51L792,42L796,51" fill="none" stroke="#f6f3ea" stroke-width="1.2" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="505.30496453900713" y="153.64964539007093" text-anchor="middle" font-size="13" font-weight="500">西偏北约 15°</text>
+<circle cx="721.7000851063831" cy="405.9235744680851" r="7" fill="#101213" stroke="#67e4d5" stroke-width="2"/>
+<circle cx="721.7000851063831" cy="405.9235744680851" r="3" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<text x="731.7000851063831" y="428.9235744680851" text-anchor="end" font-size="13" font-weight="600">Scuba Junkie</text>
+<text x="731.7000851063831" y="444.9235744680851" text-anchor="end" font-size="13" font-weight="400">推测机位</text>
+<path d="M14,451L14,455L200.82553191489362,455L200.82553191489362,451" fill="none" stroke="#f6f3ea" stroke-width="1.2" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="107.41276595744681" y="447" text-anchor="middle" font-size="12" font-weight="400">50 米</text>
+</g>
+<g transform="translate(22 544)" font-size="13">
+<path d="M0 -4h21" stroke="#ff8244" stroke-width="3"/>
+<text x="28">照片轮廓</text>
+<path d="M104 -4h21" stroke="#67e4d5" stroke-width="2.3" stroke-dasharray="5 3"/>
+<text x="132">屋脊投影</text>
+<text x="208">仅比较水平位置</text>
+</g>
+<g transform="translate(22 556)">
+<path d="M9,75L50.97710547833197,81L90.77923139820115,81L159.5085854456255,57L241.28781684382665,57L300.44726083401474,80L310.017170891251,80L347.20932134096483,57L486.4080130825838,57L523.1651676206051,79L706.0809484873263,79L776.1152902698283,43L807,59" fill="none" stroke="#ff8244" stroke-width="2.4" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M157.80345042272646,40L242.76753272692736,40" fill="none" stroke="#67e4d5" stroke-width="2.4" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="157.80345042272646" cy="40" r="2.5" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<path d="M157.80345042272646,45L157.80345042272646,68" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="2 3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="242.76753272692736" cy="40" r="2.5" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<path d="M242.76753272692736,45L242.76753272692736,68" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="2 3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="200.39820114472607" y="31" text-anchor="middle" font-size="13" font-weight="600">A</text>
+<text x="200.39820114472607" y="103" text-anchor="middle" font-size="13" font-weight="400">短屋脊</text>
+<path d="M344.37137959112,40L486.98033089653717,40" fill="none" stroke="#67e4d5" stroke-width="2.4" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="344.37137959112" cy="40" r="2.5" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<path d="M344.37137959112,45L344.37137959112,68" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="2 3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="486.98033089653717" cy="40" r="2.5" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<path d="M486.98033089653717,45L486.98033089653717,68" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="2 3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="416.8086672117743" y="31" text-anchor="middle" font-size="13" font-weight="600">B</text>
+<text x="416.8086672117743" y="103" text-anchor="middle" font-size="13" font-weight="400">长屋脊</text>
+<path d="M787.7287599126768,26L788.6205886258932,26" fill="none" stroke="#67e4d5" stroke-width="2.4" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="787.7287599126768" cy="26" r="2.5" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<path d="M787.7287599126768,31L787.7287599126768,58" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="2 3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="788.6205886258932" cy="26" r="2.5" fill="#67e4d5" stroke="none" stroke-width="1"/>
+<path d="M788.6205886258932,31L788.6205886258932,58" fill="none" stroke="#6c6c69" stroke-width="0.9" stroke-dasharray="2 3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="776.1152902698283" y="17" text-anchor="middle" font-size="13" font-weight="600">C</text>
+<text x="776.1152902698283" y="103" text-anchor="end" font-size="13" font-weight="400">尖顶</text>
+</g>
+<text x="22" y="691" font-size="13" fill="#c0c4be">屋脊端点估读自 Google 地图卫星图与聊天图片。A、B 用于拟合视角，C 用于复核。</text>
+</svg>

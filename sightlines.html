@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>马布岛北岸 · 取景推算</title>
+<style>
+:root{color-scheme:dark;--foreground:#f6f3ea;--background:#101213;--viz-series-1:#67e4d5;--viz-series-2:#ff8244}
+body{margin:0;background:var(--background);color:var(--foreground);font:15px/1.52 'Segoe UI','PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC',sans-serif;text-rendering:optimizeLegibility}
+main{width:min(860px,calc(100% - clamp(24px,6vw,64px)));margin:clamp(16px,4vw,48px) auto}
+h3{margin:0 0 3px;font-size:clamp(18px,3vw,23px);line-height:1.4;font-weight:600;letter-spacing:.015em}
+.text-small{font-size:13px}.text-muted{color:#c0c4be}
+@supports not (color:color-mix(in srgb,red,blue)){#mabul-sightlines{--edge:#6c6c69!important;--water:#131a1b!important;--roof:#222423!important;--cone:#1b2d2c!important}}
+</style>
+</head>
+<body>
+<main>
+<div id="mabul-sightlines">
+  <style>
+    #mabul-sightlines{--ink:var(--foreground);--paper:var(--background);--site:var(--viz-series-1);--view:var(--viz-series-2);--edge:color-mix(in srgb,var(--ink) 40%,var(--paper));--roof:color-mix(in srgb,var(--ink) 8%,var(--paper));--water:color-mix(in srgb,var(--site) 4%,var(--paper));--cone:color-mix(in srgb,var(--site) 13%,var(--paper));width:100%;min-width:0}
+    #mabul-sightlines svg{display:block;width:100%;overflow:hidden}
+    #mabul-sightlines svg text{fill:var(--ink);font-family:inherit;font-variant-numeric:tabular-nums}
+    #mabul-sightlines .labelrow{display:flex;gap:6px 18px;align-items:center;flex-wrap:wrap;padding:10px 0 0}
+    #mabul-sightlines .key{display:inline-block;width:21px;vertical-align:middle;margin:0 6px 2px 0}
+    #mabul-sightlines .key.obs{border-top:3px solid var(--view)}
+    #mabul-sightlines .key.fit{border-top:2px dashed var(--site)}
+    #mabul-sightlines .src{line-height:1.5;padding-top:3px}
+  </style>
+  <h3>马布岛北岸 · 取景推算</h3>
+  <svg role="img" aria-label="按卫星图量取的三段屋脊和假设机位的俯视关系。东边的机位向西偏北拍摄，视线与潜水房屋脊 C 接近平行。"></svg>
+  <div class="labelrow text-small"><span><i class="key obs"></i>照片轮廓</span><span><i class="key fit"></i>屋脊投影</span><span>仅比较水平位置</span></div>
+  <svg role="img" aria-label="照片中的两段平屋脊与按机位拟合的投影接近。右端拐角处，预测尖顶位置比照片中稍偏右。"></svg>
+  <div class="text-small text-muted src">屋脊端点估读自 Google 地图卫星图与聊天图片。A、B 用于拟合视角，C 用于复核。</div>
+  <script>
+  (()=>{
+    const root=document.getElementById('mabul-sightlines');
+    const [top,side]=root.querySelectorAll('svg');
+    const camera=[1269.18,919.11], ridges=[[[160,809],[191,753]],[[204,683],[255,594]],[[390,439],[446,469]]];
+    const raw=[[692,1068],[1555,2195],[3527,3527]],ink='var(--ink)',edge='var(--edge)',paper='var(--paper)',site='var(--site)',view='var(--view)';
+    const angle=([x,y])=>Math.atan2(x-camera[0],camera[1]-y);
+    const ang=ridges.flat().map(angle),mu=ang.slice(0,4).reduce((a,b)=>a+b,0)/4;
+    const q=ang.map(x=>Math.tan(x-mu)),target=raw.flat(),mean=target.slice(0,4).reduce((a,b)=>a+b,0)/4;
+    const mid=q.slice(0,4).reduce((a,b)=>a+b,0)/4;
+    let num=0,den=0;
+    for(let i=0;i<4;i++){num+=(target[i]-mean)*(q[i]-mid);den+=(q[i]-mid)**2}
+    const f=num/den,dir=mu+Math.atan((1834.5-mean+f*mid)/f),project=ang.map(a=>1834.5+f*Math.tan(a-dir));
+    function draw(){
+      const w=Math.floor(root.clientWidth);if(w<1)return;
+      const small=w<465,fs=small?11.5:13,ns='http://www.w3.org/2000/svg';
+      let layer=top;
+      function el(kind,attr,parent=layer){let e=document.createElementNS(ns,kind);for(let [k,v] of Object.entries(attr))e.setAttribute(k,v);parent.append(e);return e}
+      function init(s,h){layer=s;s.replaceChildren();s.setAttribute('height',h);s.setAttribute('viewBox',[0,0,w,h].join(' '))}
+      function line(pts,stroke=ink,width=1,fill='none',dash='none'){return el('path',{d:'M'+pts.map(t=>t.join(',')).join('L')+(fill==='none'?'':'Z'),fill,stroke,'stroke-width':width,'stroke-dasharray':dash,'stroke-linejoin':'round','stroke-linecap':'round'})}
+      function dot([cx,cy],r,fill,stroke='none',sw=1){el('circle',{cx,cy,r,fill,stroke,'stroke-width':sw})}
+      function txt(x,y,content,anchor='middle',size=fs,bold=400){let e=el('text',{x,y,'text-anchor':anchor,'font-size':size,'font-weight':bold});e.textContent=content}
+      const s=(w-32)/1410, X=x=>16+s*x,Y=y=>45+s*(y-270),p=([x,y])=>[X(x),Y(y)],h=Math.ceil(Y(966)+38);
+      init(top,h);
+      el('rect',{x:0,y:12,width:w,height:h-12,rx:10,fill:'var(--water)'});
+      const cam=p(camera),geom=(a,...args)=>line(a.map(p),...args);
+      geom([camera,[390,439],[160,809]],'none',0,'var(--cone)');
+      geom([[89,854],[266,524],[319,424]],edge,Math.max(4,25*s));
+      geom([[89,854],[266,524],[319,424]],'var(--roof)',Math.max(2,25*s-2));
+      geom([[126,403],[210,256],[578,425],[505,562],[310,445],[274,498]],edge,1,'var(--roof)');
+      geom([[155,377],[198,305],[281,351],[345,344],[460,394],[452,523],[345,464],[312,437],[275,447]],edge,1,paper);
+      geom([[155,377],[215,352],[275,407],[275,447]],edge,.9);
+      geom([[198,305],[215,352],[247,367],[281,351]],edge,.9);
+      geom([[345,344],[390,439],[345,464]],edge,.9);
+      geom([[446,469],[452,523]],edge,.9);
+      geom([[446,469],[478,456]],edge,.9);
+      const houses=[[[101,830],[165,708],[244,750],[175,867]],[[159,700],[243,564],[290,594],[210,729]]];
+      houses.forEach((poly,i)=>{geom(poly,edge,1,paper);geom([poly[0],ridges[i][0],poly[3]],edge,.9);geom([poly[1],ridges[i][1],poly[2]],edge,.9)});
+      const a=p([175,781]),b=p([230,638]),c=p([418,454]);
+      [a,b,c].forEach(t=>line([t,cam],site,1,'none','4 4'));
+      ridges.forEach(pair=>{geom(pair,site,3.3);pair.forEach(v=>dot(p(v),2.6,site))});
+      txt(13,33,'Borneo Divers', 'start',fs,600);
+      txt(a[0]-18-45*s,a[1]+4,'A','middle',fs,600);
+      txt(b[0]-18-41*s,b[1]+4,'B','middle',fs,600);
+      const tag=[X(582)+10,Y(357)];
+      line([[c[0]+5,c[1]-6],[tag[0]-7,tag[1]]],edge,.9);
+      txt(tag[0],tag[1]+4,'C','middle',fs,600);
+      const nx=w-24;txt(nx,35,'北','middle',fs,500);line([[nx,65],[nx,43]],ink,1.2);line([[nx-4,51],[nx,42],[nx+4,51]],ink,1.2);
+      txt(X(880),Y(469)-2,'西偏北约 15°','middle',fs,500);
+      dot(cam,7,paper,site,2);dot(cam,3,site);
+      txt(cam[0]+10,cam[1]+23,'Scuba Junkie','end',fs,600);
+      txt(cam[0]+10,cam[1]+39,'推测机位','end',fs);
+      const scaleX=14,sy=h-15,sw=336*s;
+      line([[scaleX,sy-4],[scaleX,sy],[scaleX+sw,sy],[scaleX+sw,sy-4]],ink,1.2);
+      txt(scaleX+sw/2,sy-8,'50 米','middle',12);
+      init(side,111);
+      const xx=x=>9+(w-18)*x/3669;
+      const roof=[[0,75],[193,81],[376,81],[692,57],[1068,57],[1340,80],[1384,80],[1555,57],[2195,57],[2364,79],[3205,79],[3527,43],[3669,59]];
+      line(roof.map(([x,y])=>[xx(x),y]),view,2.4);
+      raw.forEach(([lo,hi],i)=>{
+        const m=(lo+hi)/2,l=xx(project[i*2]),r=xx(project[i*2+1]),y=i===2?26:40;
+        line([[l,y],[r,y]],site,2.4,'none','5 4');
+        for(let x of [l,r]){dot([x,y],2.5,site);line([[x,y+5],[x,i===2?58:68]],edge,.9,'none','2 3')}
+        txt(xx(m),y-9,'ABC'[i],'middle',fs,600);
+        txt(xx(m),103,['短屋脊','长屋脊','尖顶'][i],i===2?'end':'middle',fs)
+      });
+    }
+    draw();new ResizeObserver(draw).observe(root)
+  })();
+  </script>
+</div>
+
+</main>
+</body>
+</html>

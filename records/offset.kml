@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>马布岛北岸 · 交卷点与原片 GPS</name>
+    <description>两点水平相距约 17.44 米。从交卷点到原片 GPS 记录点，向东 14.82 米，向北 9.20 米。连线方位角约 58.17°，非镜头朝向。</description>
+    <LookAt>
+      <longitude>118.632066736</longitude>
+      <latitude>4.248811597</latitude>
+      <altitude>0</altitude>
+      <heading>0</heading>
+      <tilt>0</tilt>
+      <range>90</range>
+    </LookAt>
+    <Style id="guess">
+      <IconStyle><color>ff397eff</color><scale>0.9</scale><Icon><href>https://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href></Icon><hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/></IconStyle>
+      <LabelStyle><color>ff397eff</color><scale>1.1</scale></LabelStyle>
+    </Style>
+    <Style id="original">
+      <IconStyle><color>ffd5e467</color><scale>0.9</scale><Icon><href>https://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href></Icon><hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/></IconStyle>
+      <LabelStyle><color>ffd5e467</color><scale>1.1</scale></LabelStyle>
+    </Style>
+    <Placemark>
+      <name>交卷点</name>
+      <description>4.248770000° N, 118.632000000° E</description>
+      <styleUrl>#guess</styleUrl>
+      <Point><coordinates>118.632000000,4.248770000,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>原片 GPS</name>
+      <description>4.248853194° N, 118.632133472° E</description>
+      <styleUrl>#original</styleUrl>
+      <Point><coordinates>118.632133472,4.248853194,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

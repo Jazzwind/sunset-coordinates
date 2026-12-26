@@ -1,0 +1,287 @@
+{
+ "submitted_lat_lon_deg": [
+  4.24877,
+  118.632
+ ],
+ "exif": {
+  "latitude_dms": [
+   4.0,
+   14.0,
+   55.8715
+  ],
+  "longitude_dms": [
+   118.0,
+   37.0,
+   55.6805
+  ],
+  "latitude_ref": "N",
+  "longitude_ref": "E",
+  "latitude_rationals": [
+   [
+    4,
+    1
+   ],
+   [
+    14,
+    1
+   ],
+   [
+    558715,
+    10000
+   ]
+  ],
+  "longitude_rationals": [
+   [
+    118,
+    1
+   ],
+   [
+    37,
+    1
+   ],
+   [
+    556805,
+    10000
+   ]
+  ],
+  "lat_lon_deg": [
+   4.248853194444444,
+   118.63213347222222
+  ],
+  "altitude_m": 72.0,
+  "altitude_ref": 0,
+  "gps_time_utc": "2026-04-17T10:35:37+00:00",
+  "gps_time_at_capture_offset": "2026-04-17T18:35:37+08:00",
+  "local_capture_time": "2026-04-17T18:35:41.560+08:00",
+  "subsecond_original": "5600",
+  "capture_minus_gps_seconds": 4.56,
+  "local_minute": "2026-04-17 18:35",
+  "size_px": [
+   4096,
+   3072
+  ],
+  "software": "MediaTek Camera Application",
+  "model": "OPPO Find X9 Pro",
+  "lens_model": "OPPO Find X9 Pro  back camera 16.53mm f/2.1",
+  "focal_length_mm": 16.53,
+  "focal_length_35mm_equivalent_mm": 70,
+  "iso": 1600,
+  "aperture": 2.1,
+  "exposure_seconds": 0.029997501,
+  "zoom": 1.0,
+  "brightness": 0.3,
+  "exif_version": "0220",
+  "gps_image_direction_deg": null,
+  "gps_horizontal_positioning_error_m": null
+ },
+ "windows_screenshot_transcription": {
+  "latitude_dms": [
+   4,
+   14,
+   55.8715
+  ],
+  "longitude_dms": [
+   118,
+   37,
+   55.6805
+  ],
+  "altitude_m": 72,
+  "size_px": [
+   4096,
+   3072
+  ],
+  "local_minute": "2026-04-17 18:35",
+  "software": "MediaTek Camera Application",
+  "lens_prefix": "OPPO Find X9 Pro back camera 16.53mm",
+  "exif_version": "0220",
+  "zoom": 1,
+  "brightness": 0.3
+ },
+ "screenshot_matches": {
+  "latitude_dms": true,
+  "longitude_dms": true,
+  "altitude_m": true,
+  "size_px": true,
+  "local_minute": true,
+  "software": true,
+  "exif_version": true,
+  "zoom": true,
+  "brightness": true,
+  "lens_prefix": true,
+  "filename_matches": true
+ },
+ "all_transcribed_fields_match": true,
+ "wgs84": {
+  "from": "交卷点",
+  "to": "EXIF 记录点",
+  "distance_m": 17.44110720503946,
+  "initial_bearing_deg": 58.16527807544071,
+  "east_m": 14.817497180521043,
+  "north_m": 9.19967379002812,
+  "vincenty_iterations": 4,
+  "midpoint_curvature_distance_m": 17.441107206725164,
+  "absolute_method_difference_m": 1.685702244458298e-09
+ },
+ "projection": {
+  "map_center_lat_lon": [
+   4.2493653,
+   118.6308102
+  ],
+  "screen_center_px": [
+   382,
+   474
+  ],
+  "zoom": 20,
+  "degrees_per_pixel_longitude": 1.341104507446289e-06,
+  "photo_width_px": 3669,
+  "endpoint_order": [
+   "A1",
+   "A2",
+   "B1",
+   "B2",
+   "C1",
+   "C2"
+  ],
+  "ridges_xy_z20": [
+   [
+    [
+     160,
+     809
+    ],
+    [
+     191,
+     753
+    ]
+   ],
+   [
+    [
+     204,
+     683
+    ],
+    [
+     255,
+     594
+    ]
+   ],
+   [
+    [
+     390,
+     439
+    ],
+    [
+     446,
+     469
+    ]
+   ]
+  ],
+  "observed_x_px": [
+   [
+    692,
+    1068
+   ],
+   [
+    1555,
+    2195
+   ],
+   [
+    3527,
+    3527
+   ]
+  ],
+  "chart_original": {
+   "camera_xy_z20": [
+    1269.18,
+    919.11
+   ],
+   "azimuth_deg": 284.8525404516231,
+   "horizontal_fov_deg": 28.91376026035176,
+   "focal_px": 7115.572286608774,
+   "projected_x_px": [
+    684.1602250638889,
+    1074.8033553572639,
+    1541.9518693230816,
+    2197.631371001748,
+    3580.395764560916,
+    3584.4961649979978
+   ],
+   "projected_minus_observed_px": [
+    -7.839774936111098,
+    6.803355357263854,
+    -13.04813067691839,
+    2.6313710017479934,
+    53.39576456091618,
+    57.49616499799777
+   ],
+   "AB_rmse_px": 8.439868818246904,
+   "C_span_px": 4.100400437081589,
+   "C_projected_midpoint_x_px": 3582.445964779457,
+   "C_midpoint_minus_observed_px": 55.44596477945697
+  },
+  "submitted_reprojected": {
+   "camera_xy_z20": [
+    1269.1791820844014,
+    919.111461401857
+   ],
+   "azimuth_deg": 284.8526266639145,
+   "horizontal_fov_deg": 28.91378104328556,
+   "focal_px": 7115.566948297427,
+   "projected_x_px": [
+    684.1601571040496,
+    1074.803446616398,
+    1541.95184126344,
+    2197.6313585434764,
+    3580.395714932458,
+    3584.496966877304
+   ],
+   "projected_minus_observed_px": [
+    -7.839842895950369,
+    6.803446616398105,
+    -13.048158736560026,
+    2.631358543476381,
+    53.39571493245785,
+    57.4969668773042
+   ],
+   "AB_rmse_px": 8.439912865281196,
+   "C_span_px": 4.101251944846354,
+   "C_projected_midpoint_x_px": 3582.4463409048813,
+   "C_midpoint_minus_observed_px": 55.446340904881026
+  },
+  "exif_refitted": {
+   "camera_xy_z20": [
+    1368.7032844013638,
+    856.9061854957937
+   ],
+   "azimuth_deg": 280.620298928358,
+   "horizontal_fov_deg": 26.420237819213234,
+   "focal_px": 7815.222021263792,
+   "projected_x_px": [
+    687.331983355964,
+    1071.202730922216,
+    1544.1053839374367,
+    2197.8695907816036,
+    3567.4046167033284,
+    3521.59484505643
+   ],
+   "projected_minus_observed_px": [
+    -4.668016644036015,
+    3.2027309222160056,
+    -10.894616062563273,
+    2.8695907816036197,
+    40.40461670332843,
+    -5.405154943569869
+   ],
+   "AB_rmse_px": 6.30426591986811,
+   "C_span_px": 45.8097716468983,
+   "C_projected_midpoint_x_px": 3544.4997308798793,
+   "C_midpoint_minus_observed_px": 17.49973087987928
+  }
+ },
+ "interpretation": [
+  "截图的度分秒统一至小数点后四位秒，镜头名称按可见前缀比对，时间比较到分钟。",
+  "水平距离只比较交卷坐标与手机写入的定位坐标。高度不参与，精确站位仍然未知。",
+  "相机时间与定位时间的差异不能单独证明移动，定位精度和镜头朝向在此原片中未记录。",
+  "A/B 为拟合数据。C 的两端都与一个可见尖顶比较，用两端投影横坐标的平均值汇报偏差。",
+  "交卷坐标的直接换算、原图表的固定机位和 EXIF 点的重新拟合分列，均保留原始的屋脊选点。",
+  "投影以聊天图 3669 像素宽为基准。平面估读和透视近似不能证明唯一解。"
+ ]
+}

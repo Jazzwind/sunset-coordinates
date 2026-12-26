@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-labelledby="title desc" fill="#f6f3ea" font-family="'Segoe UI','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif">
+  <title id="title">交卷点与原片 GPS 记录相距 17.44 米</title>
+  <desc id="desc">局部等比例平面图，北朝上，东朝右。从交卷点到原片 GPS 记录点，向东 14.82 米，向北 9.20 米。连线方位角从正北顺时针量取 58.17 度，与拍摄方向分开计算。</desc>
+  <defs>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="44" height="44" x="62" y="296">
+      <path d="M44 0H0V44" fill="none" stroke="#3b4143" stroke-width="1.2"/>
+    </pattern>
+    <linearGradient id="travel" gradientUnits="userSpaceOnUse" x1="62" x2="388.04" y1="296" y2="93.60">
+      <stop stop-color="#ff7e39"/>
+      <stop offset=".5" stop-color="#f6f3ea"/>
+      <stop offset="1" stop-color="#67e4d5"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="400" rx="16" fill="#101213"/>
+  <rect x="18" y="18" width="470" height="364" rx="10" fill="#16191b"/>
+  <rect x="18" y="18" width="470" height="364" rx="10" fill="url(#grid)"/>
+  <g fill="#c5cbca" font-size="15">
+    <text x="38" y="49">上北右东　每格 2 米</text>
+    <text x="62" y="101" text-anchor="middle" font-size="17" font-weight="650">N</text>
+  </g>
+  <path d="M62 158V112m-6 12 6-12 6 12" stroke="#c5cbca" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 296H388.04V93.60Z" fill="#67e4d5" fill-opacity=".06"/>
+  <path d="M62 296H388.04V93.60" stroke="#c7d0ce" stroke-width="1.7" stroke-dasharray="5 5" fill="none"/>
+  <path d="M371.04 296V279H388.04" fill="none" stroke="#c7d0ce" stroke-width="1.5"/>
+  <path d="M62 296L388.04 93.60" stroke="url(#travel)" stroke-width="3.8" fill="none"/>
+  <g text-anchor="middle" font-size="18">
+    <text x="225" y="326">向东 14.82 m</text>
+    <text x="431" y="188">向北</text>
+    <text x="431" y="214">9.20 m</text>
+    <text transform="translate(225.02 194.80) rotate(-31.83)" y="-13" font-size="27" font-weight="650">17.44 m</text>
+  </g>
+  <g stroke-width="3.2" fill="#16191b">
+    <circle cx="62" cy="296" r="11" stroke="#ff7e39"/>
+    <circle cx="388.04" cy="93.60" r="11" stroke="#67e4d5"/>
+  </g>
+  <circle cx="62" cy="296" r="5" fill="#ff7e39"/>
+  <circle cx="388.04" cy="93.60" r="5" fill="#67e4d5"/>
+  <g font-weight="600" font-size="17">
+    <text x="37" y="331" fill="#ff7e39">交卷点</text>
+    <text x="388" y="66" fill="#67e4d5" text-anchor="middle">原片 GPS</text>
+  </g>
+  <g transform="translate(526 0)">
+    <text y="53" font-size="23" font-weight="600">交卷坐标与原片记录</text>
+    <g font-size="17" font-weight="600">
+      <text y="99" fill="#ff7e39">交卷点</text>
+      <text y="179" fill="#67e4d5">原片 EXIF</text>
+    </g>
+    <g font-family="Consolas,'SFMono-Regular',monospace" font-size="19">
+      <text y="130">4.248770000° N</text>
+      <text x="171" y="130">118.632000000° E</text>
+      <text y="210">4.248853194° N</text>
+      <text x="171" y="210">118.632133472° E</text>
+    </g>
+    <path d="M0 239H358" stroke="#41484a"/>
+    <text y="280" fill="#c5cbca" font-size="16">从交卷点指向原片 GPS</text>
+    <text y="326" font-size="35" font-weight="650">58.17°</text>
+    <text x="151" y="322" font-size="17">从正北顺时针量取</text>
+    <text y="362" fill="#c5cbca" font-size="16">这是两点连线的方位角，非镜头朝向。</text>
+  </g>
+</svg>
